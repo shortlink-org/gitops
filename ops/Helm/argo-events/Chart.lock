@@ -1,6 +1,6 @@
 dependencies:
 - name: argo-events
   repository: https://argoproj.github.io/argo-helm
-  version: 2.4.21
-digest: sha256:144b089aa1cf3e1af81cddf5f82c4a0e8eec94b77bcba21a33c82451eb787ce7
-generated: "2026-03-18T22:01:08.32184592Z"
+  version: 2.4.30
+digest: sha256:68aa7e4b0768fe841c0011a746aa6929d377927ae3e2b41a566450b299f8a823
+generated: "2026-12-16T01:15:18.335070659Z"
